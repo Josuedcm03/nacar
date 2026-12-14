@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="4" viewBox="0 0 56 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Overlay">
+<rect width="56" height="4" rx="2" fill="white" fill-opacity="0.3"/>
+<path id="Background" d="M0 2C0 0.895431 0.895431 0 2 0H42.8C43.9046 0 44.8 0.895431 44.8 2V2C44.8 3.10457 43.9046 4 42.8 4H2C0.895428 4 0 3.10457 0 2V2Z" fill="white"/>
+</g>
+</svg>
